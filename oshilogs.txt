@@ -12,56 +12,70 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Saila =====
-[1]Saila       |23:53:00 | 02-12-2026| login OK @mysailaa | score=3840 rank=2071
-[1]Saila       |23:53:00 | 02-12-2026| serverTime=2026-12-02T23:53:00.000Z local=2026-12-02T23:53:00.733Z
+[1]Saila       |02:51:26 | 04-12-2026| login OK @mysailaa | score=3850 rank=2066
+[1]Saila       |02:51:26 | 04-12-2026| serverTime=2026-12-04T02:51:26.000Z local=2026-12-04T02:51:26.695Z
 --> [1]Saila menjalankan: Claim Daily
-[1]Saila       |23:53:02 | 02-12-2026| daily: sudah klaim (already=true) score=3840
---> [1]Saila menjalankan: Auto All Tasks (1 pending)
-[1]Saila       |23:53:03 | 02-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/mysailaa/status/2128275836586275045
-[1]Saila       |23:53:03 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Saila       |23:53:04 | 02-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128198907155145 | proof=https://x.com/mysailaa/status/2128276017998963959
+[1]Saila       |02:51:27 | 04-12-2026| daily: OK +10 poin score=3860
+--> [1]Saila menjalankan: Auto All Tasks (7 pending)
+[1]Saila       |02:51:29 | 04-12-2026| [1/7] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mysailaa/status/2128683047352858505
+[1]Saila       |02:51:29 | 04-12-2026| delay 10s...
+[1]Saila       |02:51:40 | 04-12-2026| [2/7] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mysailaa/status/2128683177408076149
+[1]Saila       |02:51:40 | 04-12-2026| delay 10s...
+[1]Saila       |02:51:52 | 04-12-2026| [3/7] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mysailaa/status/2128683224038217026
+[1]Saila       |02:51:52 | 04-12-2026| delay 10s...
+[1]Saila       |02:52:03 | 04-12-2026| [4/7] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mysailaa/status/2128683427855426268
+[1]Saila       |02:52:03 | 04-12-2026| delay 10s...
+[1]Saila       |02:52:15 | 04-12-2026| [5/7] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mysailaa/status/2128683483606140434
+[1]Saila       |02:52:15 | 04-12-2026| delay 10s...
+[1]Saila       |02:52:26 | 04-12-2026| [6/7] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mysailaa/status/2128683241127595291
+[1]Saila       |02:52:26 | 04-12-2026| delay 10s...
+[1]Saila       |02:52:37 | 04-12-2026| [7/7] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mysailaa/status/2128683388770324336
+[1]Saila       |02:52:37 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Saila       |02:52:38 | 04-12-2026| [1/1] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128677780233896 | proof=https://x.com/mysailaa/status/2128683498994466864
 --> [1]Saila menjalankan: Watch Anime
-[1]Saila       |23:53:05 | 02-12-2026| watch: semua video sudah completed
+[1]Saila       |02:52:38 | 04-12-2026| watch: semua video sudah completed
 --> [1]Saila menjalankan: Read Article
-[1]Saila       |23:53:06 | 02-12-2026| news: 35/35 artikel selesai dibaca
-[1]Saila       |23:53:06 | 02-12-2026| mint eligibility: {"userId":"1716752719195840512","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@sailamaliva","status":"submitted","revision":"96544803-5b03-4777-bd40-33e0789ced
-[1]Saila       |23:53:06 | 02-12-2026| news: semua artikel sudah dibaca
+[1]Saila       |02:52:39 | 04-12-2026| news: 35/38 artikel selesai dibaca
+[1]Saila       |02:52:40 | 04-12-2026| mint eligibility: {"userId":"1716752719195840512","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@sailamaliva","status":"submitted","revision":"96544803-5b03-4777-bd40-33e0789ced
+[1]Saila       |02:52:46 | 04-12-2026| news [1/3] oshi-claim-how-to-2026-12: OK completed=36
+[1]Saila       |02:52:54 | 04-12-2026| news [2/3] oshi-cashtag-on-x-2026-12: OK completed=37
+[1]Saila       |02:53:02 | 04-12-2026| news [3/3] oshi-cashback-swap-2026-12: OK completed=38
 --> [1]Saila menjalankan: Quiz Anime
 --> [1]Saila menjalankan: Music Missions (realtime, bisa lama!)
-[1]Saila       |23:53:08 | 02-12-2026| music: kedua misi sudah tercapai, stop
-[1]Saila       |23:53:08 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Saila       |23:53:08 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Saila       |23:53:08 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Saila       |02:53:05 | 04-12-2026| music: kedua misi sudah tercapai, stop
+[1]Saila       |02:53:05 | 04-12-2026| mission music-listens-10: sudah diklaim
+[1]Saila       |02:53:05 | 04-12-2026| mission music-minutes-30: sudah diklaim
+[1]Saila       |02:53:05 | 04-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Saila menjalankan: Claim Missions
-[1]Saila       |23:53:08 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Saila       |23:53:08 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Saila       |23:53:08 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Saila       |02:53:06 | 04-12-2026| mission music-listens-10: sudah diklaim
+[1]Saila       |02:53:06 | 04-12-2026| mission music-minutes-30: sudah diklaim
+[1]Saila       |02:53:06 | 04-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Saila menjalankan: Check Eligibility
 
 --- eligibility [1]Saila ---
-  @mysailaa | score=3840 rank=2071
-  tasks    [###################-] 20/21
+  @mysailaa | score=3850 rank=2066
+  tasks    [#############-------] 12/19
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
   quiz     [?]
   watch    [####################] 22/17
   music    [#################---] 11/13
-  artikel  [####################] 35/35
+  artikel  [####################] 38/38
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Saila menjalankan: Read Manga
-[1]Saila       |23:53:11 | 02-12-2026| manga: 0/13 chapter belum completed
+[1]Saila       |02:53:08 | 04-12-2026| manga: 0/13 chapter belum completed
 --> [1]Saila menjalankan: Get Gift
-[1]Saila       |23:53:13 | 02-12-2026| gift: 3/12 belum diterima
-[1]Saila       |23:53:13 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Saila       |23:53:16 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Saila       |23:53:18 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Saila       |02:53:09 | 04-12-2026| gift: 3/12 belum diterima
+[1]Saila       |02:53:10 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Saila       |02:53:12 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Saila       |02:53:15 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Saila menjalankan: Setup Profile
-[1]Saila       |23:53:21 | 02-12-2026| profile: bio="https://x.com/mysailaa" fav=yuki rewardAt=1791687979
-[1]Saila       |23:53:21 | 02-12-2026| profile: bonus sudah diklaim, skip
+[1]Saila       |02:53:17 | 04-12-2026| profile: bio="https://x.com/mysailaa" fav=yuki rewardAt=1791687979
+[1]Saila       |02:53:17 | 04-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Saila menjalankan: Bind Wallet
-[1]Saila       |23:53:21 | 02-12-2026| wallet: sudah terikat FwvxqPLVnU... (solana)
+[1]Saila       |02:53:17 | 04-12-2026| wallet: sudah terikat FwvxqPLVnU... (solana)
 
 == RINGKASAN ==
-- Saila: daily=already | tasks OK 2/2 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Saila: daily=claimed | tasks OK 8/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 3 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
